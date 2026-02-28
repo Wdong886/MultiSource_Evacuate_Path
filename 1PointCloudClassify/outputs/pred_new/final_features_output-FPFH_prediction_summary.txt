@@ -1,0 +1,7 @@
+input_csv: result/final_features_output-FPFH.csv
+model_path: outputs/stacking_large/stacking_final_model.joblib
+n_points: 27511334
+n_predicted_classes: 8
+classes: ['0', '1', '2', '3', '4', '5', '6', '7']
+out_csv: outputs/pred_new\final_features_output-FPFH_predicted.csv
+out_png: outputs/pred_new\final_features_output-FPFH_pred_scatter.png

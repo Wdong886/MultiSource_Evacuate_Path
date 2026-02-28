@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/evaluate_depth.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/evaluate_pose.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/export_gt_depth.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/kitti_utils.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/layers.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/make_hazy_image.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/make_hazy_video.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/make_hazy_video_test2.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/test.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/test_simple.py" charset="UTF-8" />
+    <file url="file://E:/Anaconda3/Lib/site-packages/torch/__init__.py" charset="UTF-8" />
+    <file url="file://E:/Anaconda3/Lib/site-packages/torch/nn/modules/activation.py" charset="UTF-8" />
+  </component>
+</project>
